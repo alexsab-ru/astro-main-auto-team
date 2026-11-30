@@ -161,7 +161,7 @@
     <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Черный</exterior_color>
     <mileage>
-      <value>28</value>
+      <value>29</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
@@ -305,7 +305,7 @@
     <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
-      <value>3</value>
+      <value>6</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
@@ -329,7 +329,7 @@
     <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>5</value>
+      <value>6</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
