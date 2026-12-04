@@ -74,6 +74,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LMGAE3G84T1006069</id>
+    <link>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gl-black-2026/</link>
+    <brand>Gac</brand>
+    <model>GS4</model>
+    <year>2026</year>
+    <title>Gac GS4 GL 2026</title>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/0/full.webp?v=dc90409f2836</image_link>
+    <price>4049000 RUB</price>
+    <sale_price>3199000 RUB</sale_price>
+    <min_price>3199000 RUB</min_price>
+    <max_price>4049000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>1</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LMGAE3G84T1006069</vin>
+    <availability>на заказ</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LMGAE3G86T1006168</id>
     <link>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</link>
     <brand>Gac</brand>
@@ -152,7 +176,7 @@
     <model>S9</model>
     <year>2026</year>
     <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/0/full.webp?v=f53eaf2b2ec3</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/0/full.webp?v=43ee5e41860d</image_link>
     <price>6949000 RUB</price>
     <sale_price>6649000 RUB</sale_price>
     <min_price>6649000 RUB</min_price>
@@ -218,27 +242,27 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGJU3G85T1063688</id>
-    <link>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gt-gray-2026/</link>
+    <id>LMGJU3G83T1065990</id>
+    <link>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-white-2026/</link>
     <brand>Gac</brand>
     <model>GS8, II</model>
     <year>2026</year>
-    <title>Gac GS8, II GT 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1063688/0/full.webp?v=ac5ed14fa1eb</image_link>
-    <price>4949000 RUB</price>
-    <sale_price>3849000 RUB</sale_price>
-    <min_price>3849000 RUB</min_price>
-    <max_price>4949000 RUB</max_price>
+    <title>Gac GS8, II GX Premium 2026</title>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=be6c3c2a04a4</image_link>
+    <price>5349000 RUB</price>
+    <sale_price>4249000 RUB</sale_price>
+    <min_price>4249000 RUB</min_price>
+    <max_price>5349000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS8, II, GT, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
+    <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>4</value>
+      <value>1</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
-    <vin>LMGJU3G85T1063688</vin>
-    <availability>в наличии</availability>
+    <vin>LMGJU3G83T1065990</vin>
+    <availability>на заказ</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -257,7 +281,7 @@
     <description>Автомобиль Gac GS8, II, GT, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Черный</exterior_color>
     <mileage>
-      <value>4</value>
+      <value>5</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
@@ -281,11 +305,35 @@
     <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Серебряный</exterior_color>
     <mileage>
-      <value>8</value>
+      <value>9</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGJU3G86T1065417</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LMGJU3G87T1066981</id>
+    <link>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-white-2026/</link>
+    <brand>Gac</brand>
+    <model>GS8, II</model>
+    <year>2026</year>
+    <title>Gac GS8, II GX Premium 2026</title>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=be6c3c2a04a4</image_link>
+    <price>5349000 RUB</price>
+    <sale_price>4249000 RUB</sale_price>
+    <min_price>4249000 RUB</min_price>
+    <max_price>5349000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>4</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LMGJU3G87T1066981</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -305,7 +353,7 @@
     <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Черный</exterior_color>
     <mileage>
-      <value>8</value>
+      <value>9</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
@@ -329,7 +377,7 @@
     <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
-      <value>6</value>
+      <value>7</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
