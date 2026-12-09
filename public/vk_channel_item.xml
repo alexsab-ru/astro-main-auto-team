@@ -8,7 +8,7 @@
     <model>GS4</model>
     <year>2026</year>
     <title>Gac GS4 GB 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/0/full.webp?v=1906576782bf</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/0/full.webp?v=622af55813f5</image_link>
     <price>3899000 RUB</price>
     <sale_price>3049000 RUB</sale_price>
     <min_price>3049000 RUB</min_price>
@@ -32,7 +32,7 @@
     <model>GS4</model>
     <year>2026</year>
     <title>Gac GS4 GB 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/0/full.webp?v=eda71af424de</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/0/full.webp?v=1343acd855b9</image_link>
     <price>3899000 RUB</price>
     <sale_price>3049000 RUB</sale_price>
     <min_price>3049000 RUB</min_price>
@@ -56,7 +56,7 @@
     <model>GS4</model>
     <year>2026</year>
     <title>Gac GS4 GL 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/0/full.webp?v=dc90409f2836</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/0/full.webp?v=da442d148029</image_link>
     <price>4049000 RUB</price>
     <sale_price>3199000 RUB</sale_price>
     <min_price>3199000 RUB</min_price>
@@ -80,7 +80,7 @@
     <model>GS4</model>
     <year>2026</year>
     <title>Gac GS4 GL 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/0/full.webp?v=ebabe3ca8bef</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/0/full.webp?v=b79233482664</image_link>
     <price>4049000 RUB</price>
     <sale_price>3199000 RUB</sale_price>
     <min_price>3199000 RUB</min_price>
@@ -104,7 +104,7 @@
     <model>Empow</model>
     <year>2025</year>
     <title>Gac Empow GL S-style 2025</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/0/full.webp?v=7a0d2362c157</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/0/full.webp?v=2078f70646a1</image_link>
     <price>3319000 RUB</price>
     <sale_price>2637100 RUB</sale_price>
     <min_price>2637100 RUB</min_price>
@@ -128,7 +128,7 @@
     <model>Empow</model>
     <year>2025</year>
     <title>Gac Empow GL S-style 2025</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/0/full.webp?v=2e32ddabcc3e</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/0/full.webp?v=6ceb6edafce2</image_link>
     <price>3319000 RUB</price>
     <sale_price>2637100 RUB</sale_price>
     <min_price>2637100 RUB</min_price>
@@ -152,7 +152,7 @@
     <model>S9</model>
     <year>2026</year>
     <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/0/full.webp?v=43ee5e41860d</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/0/full.webp?v=1a401da7f315</image_link>
     <price>6949000 RUB</price>
     <sale_price>6649000 RUB</sale_price>
     <min_price>6649000 RUB</min_price>
@@ -170,37 +170,13 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGJU3G5XT1067810</id>
-    <link>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gl-black-2026/</link>
-    <brand>Gac</brand>
-    <model>GS8, II</model>
-    <year>2026</year>
-    <title>Gac GS8, II GL 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/0/full.webp?v=83d0bbbaceee</image_link>
-    <price>4649000 RUB</price>
-    <sale_price>3999000 RUB</sale_price>
-    <min_price>3999000 RUB</min_price>
-    <max_price>4649000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS8, II, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>10</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJU3G5XT1067810</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LMGJU3G82T1061591</id>
     <link>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-green-2026/</link>
     <brand>Gac</brand>
     <model>GS8, II</model>
     <year>2026</year>
     <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/0/full.webp?v=0447e16f68c1</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/0/full.webp?v=d79d29c05e6b</image_link>
     <price>5349000 RUB</price>
     <sale_price>4249000 RUB</sale_price>
     <min_price>4249000 RUB</min_price>
@@ -224,7 +200,7 @@
     <model>GS8, II</model>
     <year>2026</year>
     <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=be6c3c2a04a4</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=edcf812631e5</image_link>
     <price>5349000 RUB</price>
     <sale_price>4249000 RUB</sale_price>
     <min_price>4249000 RUB</min_price>
@@ -248,7 +224,7 @@
     <model>GS8, II</model>
     <year>2026</year>
     <title>Gac GS8, II GT 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/0/full.webp?v=f4ae77468cdf</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/0/full.webp?v=289d4c4ec061</image_link>
     <price>4949000 RUB</price>
     <sale_price>3849000 RUB</sale_price>
     <min_price>3849000 RUB</min_price>
@@ -272,7 +248,7 @@
     <model>GS8, II</model>
     <year>2026</year>
     <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/0/full.webp?v=87c79c66aad3</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/0/full.webp?v=0343afd5c8d1</image_link>
     <price>5349000 RUB</price>
     <sale_price>4249000 RUB</sale_price>
     <min_price>4249000 RUB</min_price>
@@ -296,7 +272,7 @@
     <model>GS8, II</model>
     <year>2026</year>
     <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=be6c3c2a04a4</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=edcf812631e5</image_link>
     <price>5349000 RUB</price>
     <sale_price>4249000 RUB</sale_price>
     <min_price>4249000 RUB</min_price>
@@ -320,7 +296,7 @@
     <model>GS8, II</model>
     <year>2026</year>
     <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/0/full.webp?v=91caf68b3966</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/0/full.webp?v=bc85f3234266</image_link>
     <price>5349000 RUB</price>
     <sale_price>4249000 RUB</sale_price>
     <min_price>4249000 RUB</min_price>
@@ -344,7 +320,7 @@
     <model>GS8, II</model>
     <year>2026</year>
     <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/0/full.webp?v=4e1e48a87506</image_link>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/0/full.webp?v=0007a8f646c3</image_link>
     <price>5349000 RUB</price>
     <sale_price>4249000 RUB</sale_price>
     <min_price>4249000 RUB</min_price>

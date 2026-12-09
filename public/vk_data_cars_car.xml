@@ -19,8 +19,8 @@
       <run>6</run>
       <description>Автомобиль Gac GS4, GB, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/0/full.webp?v=1906576782bf</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/1/full.webp?v=83e1eb049444</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/0/full.webp?v=622af55813f5</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/1/full.webp?v=548b31462a1a</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/2/full.webp?v=94db18913b94</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/3/full.webp?v=4900f4ce7bff</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G53T1004528/4/full.webp?v=1bf16eedcfdc</image>
@@ -57,8 +57,8 @@
       <run>5</run>
       <description>Автомобиль Gac GS4, GB, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/0/full.webp?v=eda71af424de</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/1/full.webp?v=7ce7e3945851</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/0/full.webp?v=1343acd855b9</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/1/full.webp?v=5e1fc428459a</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/2/full.webp?v=5bed0b91d713</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/3/full.webp?v=b18df53ea8e2</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/4/full.webp?v=8e7197f72bfa</image>
@@ -100,8 +100,8 @@
       <run>1</run>
       <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/0/full.webp?v=dc90409f2836</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/1/full.webp?v=1010d3bd5eea</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/0/full.webp?v=da442d148029</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/1/full.webp?v=98cf0363fdfb</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/2/full.webp?v=01159c0a0e42</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/3/full.webp?v=3b38011c414f</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/4/full.webp?v=a5d66185c4cc</image>
@@ -140,8 +140,8 @@
       <run>8</run>
       <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/0/full.webp?v=ebabe3ca8bef</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/1/full.webp?v=ae4ab3efc164</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/0/full.webp?v=b79233482664</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/1/full.webp?v=f4e83f132d60</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/2/full.webp?v=e513e89fcc1e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/3/full.webp?v=ea9bf8012077</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/4/full.webp?v=79a3ac5d9a72</image>
@@ -184,8 +184,8 @@
       <run>10</run>
       <description>Автомобиль Gac Empow, GL S-style, 1.5 AMT (170 л.с.), 2025 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/0/full.webp?v=7a0d2362c157</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/1/full.webp?v=b01c63809b2b</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/0/full.webp?v=2078f70646a1</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/1/full.webp?v=62da57b4139b</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/2/full.webp?v=57ca4593be17</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/3/full.webp?v=5f8a1987032e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L82S3147751/4/full.webp?v=11cbcb99fedb</image>
@@ -219,8 +219,8 @@
       <run>6</run>
       <description>Автомобиль Gac Empow, GL S-style, 1.5 AMT (170 л.с.), 2025 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/0/full.webp?v=2e32ddabcc3e</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/1/full.webp?v=551aa1dc71ce</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/0/full.webp?v=6ceb6edafce2</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/1/full.webp?v=d8f2c212f385</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/2/full.webp?v=f470fd89fa29</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/3/full.webp?v=75423df4970b</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/4/full.webp?v=ce183db0f015</image>
@@ -266,8 +266,8 @@
       <run>29</run>
       <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/0/full.webp?v=43ee5e41860d</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/1/full.webp?v=e12c62f6fc35</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/0/full.webp?v=1a401da7f315</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/1/full.webp?v=a8117b9deb32</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/2/full.webp?v=aa35864542ab</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/3/full.webp?v=657f9ac71ae3</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJF3S89T1000532/4/full.webp?v=0a4371107be1</image>
@@ -299,45 +299,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGJU3G5XT1067810</unique_id>
-      <url>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gl-black-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS8, II</folder_id>
-      <year>2026</year>
-      <vin>LMGJU3G5XT1067810</vin>
-      <price>4649000</price>
-      <sale_price>3999000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>650000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>10</run>
-      <description>Автомобиль Gac GS8, II, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/0/full.webp?v=83d0bbbaceee</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/1/full.webp?v=2ac5cfe736ae</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/2/full.webp?v=bedf6bc40617</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/3/full.webp?v=b33c6977e667</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/4/full.webp?v=e3af4036d154</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/5/full.webp?v=cc60256a5ea7</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/6/full.webp?v=302045cf60a2</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/7/full.webp?v=3327344be6e4</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/8/full.webp?v=92ea3af69bf1</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/9/full.webp?v=3c3adf915fc4</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/10/full.webp?v=8bd3bd38d5e0</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/11/full.webp?v=1b258429fe16</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/12/full.webp?v=063098c386cd</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/13/full.webp?v=04b1693c4af8</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/14/full.webp?v=e146ebdfda28</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/15/full.webp?v=9365adb701c9</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/16/full.webp?v=8acbf08fee38</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/17/full.webp?v=1721e0e3822c</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G5XT1067810/18/full.webp?v=9ce77eec8f71</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGJU3G82T1061591</unique_id>
       <url>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-green-2026/</url>
       <mark_id>Gac</mark_id>
@@ -355,8 +316,8 @@
       <run>10</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., зеленый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/0/full.webp?v=0447e16f68c1</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/1/full.webp?v=1c5df6bd837d</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/0/full.webp?v=d79d29c05e6b</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/1/full.webp?v=172e743e42a6</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/2/full.webp?v=895ccd72ed15</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/3/full.webp?v=21d96447cc2e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1061591/4/full.webp?v=b22f74b6740d</image>
@@ -395,8 +356,8 @@
       <run>1</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=be6c3c2a04a4</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/1/full.webp?v=4b1c37648adc</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=edcf812631e5</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/1/full.webp?v=f586e067e51e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/2/full.webp?v=be35bb00443d</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/3/full.webp?v=240352ae632c</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/4/full.webp?v=86bd1f6aed03</image>
@@ -435,8 +396,8 @@
       <run>5</run>
       <description>Автомобиль Gac GS8, II, GT, 2.0 AT (231 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/0/full.webp?v=f4ae77468cdf</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/1/full.webp?v=9aa4ce9f893d</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/0/full.webp?v=289d4c4ec061</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/1/full.webp?v=461502cd04ea</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/2/full.webp?v=4190f405a752</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/3/full.webp?v=2841e6401fbe</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/4/full.webp?v=2292e0bd46f8</image>
@@ -466,8 +427,8 @@
       <run>9</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., серебряный</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/0/full.webp?v=87c79c66aad3</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/1/full.webp?v=f1151c0b0556</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/0/full.webp?v=0343afd5c8d1</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/1/full.webp?v=4685ac6b3ac1</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/2/full.webp?v=5f73ad9d2693</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/3/full.webp?v=b25e5919bc21</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G86T1065417/4/full.webp?v=e5ac3b9b9b10</image>
@@ -503,8 +464,8 @@
       <run>4</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., белый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=be6c3c2a04a4</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/1/full.webp?v=4b1c37648adc</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=edcf812631e5</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/1/full.webp?v=f586e067e51e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/2/full.webp?v=be35bb00443d</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/3/full.webp?v=240352ae632c</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/4/full.webp?v=86bd1f6aed03</image>
@@ -543,8 +504,8 @@
       <run>9</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/0/full.webp?v=91caf68b3966</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/1/full.webp?v=f7c611f2aab6</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/0/full.webp?v=bc85f3234266</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/1/full.webp?v=65dad03d5f4e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/2/full.webp?v=74ed156b7f90</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/3/full.webp?v=2b3e8570f07e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G88T1065273/4/full.webp?v=6140137fb261</image>
@@ -585,8 +546,8 @@
       <run>7</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/0/full.webp?v=4e1e48a87506</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/1/full.webp?v=49cb88dafea1</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/0/full.webp?v=0007a8f646c3</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/1/full.webp?v=39f8576aa14d</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/2/full.webp?v=a1d17a2c48cb</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/3/full.webp?v=7b153df24fcd</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G89T1066285/4/full.webp?v=77c3509bcd81</image>
