@@ -122,30 +122,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGBB1L83S3147886</id>
-    <link>https://auto-team.pro/cars/gac-empow-15-amt-170-hp-gl-s-style-gray-2025/</link>
-    <brand>Gac</brand>
-    <model>Empow</model>
-    <year>2025</year>
-    <title>Gac Empow GL S-style 2025</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGBB1L83S3147886/0/full.webp?v=6ceb6edafce2</image_link>
-    <price>3319000 RUB</price>
-    <sale_price>2637100 RUB</sale_price>
-    <min_price>2637100 RUB</min_price>
-    <max_price>3319000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac Empow, GL S-style, 1.5 AMT (170 л.с.), 2025 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>6</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>sedan</body_style>
-    <vin>LMGBB1L83S3147886</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LMGJF3S89T1000532</id>
     <link>https://auto-team.pro/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-black-2026/</link>
     <brand>Gac</brand>
