@@ -96,8 +96,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>850000</max_benefit>
       <color>черный</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>5</run>
       <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G84T1006069/0/full.webp?v=da442d148029</image>
@@ -312,6 +313,8 @@
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/0/full.webp?v=ec86d39b89b5</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/1/full.webp?v=f589031b54de</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/2/full.webp?v=d6ef43203d23</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/3/full.webp?v=3c9107d94653</image>
       </images>
     </car>
     <car>
@@ -327,8 +330,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>1100000</max_benefit>
       <color>белый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>5</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G83T1065990/0/full.webp?v=edcf812631e5</image>
@@ -411,6 +415,8 @@
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/0/full.webp?v=fb2459c7fce8</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/1/full.webp?v=da4f797f54a3</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/2/full.webp?v=64d775a770d8</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/3/full.webp?v=a2edc4110865</image>
       </images>
     </car>
     <car>
@@ -470,6 +476,8 @@
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/0/full.webp?v=c114c197cd9c</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/1/full.webp?v=775bae38c7cb</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/2/full.webp?v=6649bdb86280</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/3/full.webp?v=92371c275bdd</image>
       </images>
     </car>
     <car>
@@ -528,12 +536,15 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>450000</max_benefit>
       <color>серый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>5</run>
       <description>Автомобиль Gac S7, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/0/full.webp?v=2123e347d9a5</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/1/full.webp?v=39596bcc4be6</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/2/full.webp?v=0fa789434f20</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/3/full.webp?v=582f89106987</image>
       </images>
     </car>
     <car>
@@ -555,6 +566,8 @@
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/0/full.webp?v=5e5ade03a130</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/1/full.webp?v=deee1b680aaa</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/2/full.webp?v=9035eac39591</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/3/full.webp?v=99ac033ff110</image>
       </images>
     </car>
   </cars>

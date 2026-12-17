@@ -65,12 +65,12 @@
     <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Черный</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>5</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGAE3G84T1006069</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -209,12 +209,12 @@
     <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Белый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>5</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGJU3G83T1065990</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -353,12 +353,12 @@
     <description>Автомобиль Gac S7, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>5</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGNC3S84T1002361</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
