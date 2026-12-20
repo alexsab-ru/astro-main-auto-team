@@ -383,7 +383,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>8</run>
+      <run>9</run>
       <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/0/full.webp?v=fb2459c7fce8</image>
@@ -406,6 +406,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/17/full.webp?v=ae646393da7f</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/18/full.webp?v=66713d09b297</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/19/full.webp?v=10df68ffe7b4</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/20/full.webp?v=beeb862fe312</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/21/full.webp?v=b9c9ab080cae</image>
       </images>
     </car>
     <car>
@@ -483,6 +485,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/17/full.webp?v=146c5386ac4d</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/18/full.webp?v=404f515ea997</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/19/full.webp?v=d122033e50de</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/20/full.webp?v=582e71e4d7d2</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/21/full.webp?v=aefb59b09b46</image>
       </images>
     </car>
     <car>
@@ -566,6 +570,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/17/full.webp?v=7390cedef4c9</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/18/full.webp?v=a0dfac16688f</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/19/full.webp?v=ea8353c06486</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/20/full.webp?v=7cc32487c6d0</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/21/full.webp?v=e24588148b9e</image>
       </images>
     </car>
     <car>
@@ -605,6 +611,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/17/full.webp?v=7c41fd74cdb9</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/18/full.webp?v=1dc574292840</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/19/full.webp?v=d9e3b6c7d4bf</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/20/full.webp?v=a7108578cfc5</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/21/full.webp?v=fa58a77f958e</image>
       </images>
     </car>
   </cars>
