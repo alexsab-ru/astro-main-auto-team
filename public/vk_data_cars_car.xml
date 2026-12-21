@@ -54,7 +54,7 @@
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>5</run>
+      <run>6</run>
       <description>Автомобиль Gac GS4, GB, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/0/full.webp?v=1343acd855b9</image>
@@ -410,6 +410,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/21/full.webp?v=b9c9ab080cae</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/22/full.webp?v=2f95d4270c37</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/23/full.webp?v=d6ad52b09aad</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/24/full.webp?v=5498ba73fe4c</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/25/full.webp?v=8c284b8f5391</image>
       </images>
     </car>
     <car>
@@ -491,6 +493,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/21/full.webp?v=aefb59b09b46</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/22/full.webp?v=15b5d3343e94</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/23/full.webp?v=ecc038567549</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/24/full.webp?v=b612aea439b1</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/25/full.webp?v=8abea4cb8fa3</image>
       </images>
     </car>
     <car>
@@ -578,6 +582,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/21/full.webp?v=e24588148b9e</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/22/full.webp?v=2c50a5abbba0</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/23/full.webp?v=0160104e9e14</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/24/full.webp?v=83d794fc0b73</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/25/full.webp?v=e4e743b7321a</image>
       </images>
     </car>
     <car>
