@@ -26,30 +26,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGAE3G59T1004503</id>
-    <link>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gb-gray-2026/</link>
-    <brand>Gac</brand>
-    <model>GS4</model>
-    <year>2026</year>
-    <title>Gac GS4 GB 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G59T1004503/0/full.webp?v=1343acd855b9</image_link>
-    <price>3899000 RUB</price>
-    <sale_price>3049000 RUB</sale_price>
-    <min_price>3049000 RUB</min_price>
-    <max_price>3899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS4, GB, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>6</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGAE3G59T1004503</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LMGAE3G86T1006168</id>
     <link>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</link>
     <brand>Gac</brand>
@@ -190,30 +166,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGJU3G83T1065990</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGJU3G85T1064808</id>
-    <link>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gt-black-2026/</link>
-    <brand>Gac</brand>
-    <model>GS8, II</model>
-    <year>2026</year>
-    <title>Gac GS8, II GT 2026</title>
-    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1064808/0/full.webp?v=289d4c4ec061</image_link>
-    <price>4949000 RUB</price>
-    <sale_price>3849000 RUB</sale_price>
-    <min_price>3849000 RUB</min_price>
-    <max_price>4949000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS8, II, GT, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>6</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJU3G85T1064808</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
