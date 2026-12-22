@@ -40,50 +40,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGAE3G86T1006168</unique_id>
-      <url>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS4</folder_id>
-      <year>2026</year>
-      <vin>LMGAE3G86T1006168</vin>
-      <price>4049000</price>
-      <sale_price>3199000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>850000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>8</run>
-      <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/0/full.webp?v=b79233482664</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/1/full.webp?v=f4e83f132d60</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/2/full.webp?v=617485144350</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/3/full.webp?v=8a9ece7f36a3</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/4/full.webp?v=79a3ac5d9a72</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/5/full.webp?v=15673cbb20c5</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/6/full.webp?v=b94964de328f</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/7/full.webp?v=a3f8fb7c555b</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/8/full.webp?v=11619446ec41</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/9/full.webp?v=412327ffc9b4</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/10/full.webp?v=7c5fdf9f9f08</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/11/full.webp?v=58ac1ccc2f96</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/12/full.webp?v=e6cb9317cb90</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/13/full.webp?v=14bb3cd491aa</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/14/full.webp?v=c2669afb7313</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/15/full.webp?v=7ead98eb5780</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/16/full.webp?v=6f2a734d99e6</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/17/full.webp?v=ef1b641e8fed</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/18/full.webp?v=0de3440c6947</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/19/full.webp?v=d586be10abe8</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/20/full.webp?v=eed0b957a0f5</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/21/full.webp?v=e80799f19bf7</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/22/full.webp?v=da49844c7b33</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006168/23/full.webp?v=e48bf8d0d1b8</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGBB1L82S3147751</unique_id>
       <url>https://auto-team.pro/cars/gac-empow-15-amt-170-hp-gl-s-style-white-2025/</url>
       <mark_id>Gac</mark_id>
@@ -426,6 +382,8 @@
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/27/full.webp?v=6732cc51fc3c</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/28/full.webp?v=d56c599458ea</image>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/29/full.webp?v=e2ba6bdcebb3</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/30/full.webp?v=8a36cd0e2a5b</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/31/full.webp?v=942507acecfa</image>
       </images>
     </car>
     <car>
