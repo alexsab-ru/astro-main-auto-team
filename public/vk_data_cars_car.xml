@@ -335,58 +335,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGJU3G87T1066981</unique_id>
-      <url>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-white-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS8, II</folder_id>
-      <year>2026</year>
-      <vin>LMGJU3G87T1066981</vin>
-      <price>5349000</price>
-      <sale_price>4249000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>1100000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>4</run>
-      <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/0/full.webp?v=c114c197cd9c</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/1/full.webp?v=775bae38c7cb</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/2/full.webp?v=6649bdb86280</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/3/full.webp?v=92371c275bdd</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/4/full.webp?v=3d721d8861eb</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/5/full.webp?v=37097048ae2c</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/6/full.webp?v=81746598db78</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/7/full.webp?v=96f64b9887a7</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/8/full.webp?v=d6663c384656</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/9/full.webp?v=04d8b929e737</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/10/full.webp?v=51d6c40bccb0</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/11/full.webp?v=748c6ef00838</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/12/full.webp?v=37e724336308</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/13/full.webp?v=846839e6ab25</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/14/full.webp?v=1f2963e893fe</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/15/full.webp?v=6b1c799cdea5</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/16/full.webp?v=fbe0f7d3fc0d</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/17/full.webp?v=146c5386ac4d</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/18/full.webp?v=404f515ea997</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/19/full.webp?v=d122033e50de</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/20/full.webp?v=582e71e4d7d2</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/21/full.webp?v=aefb59b09b46</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/22/full.webp?v=15b5d3343e94</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/23/full.webp?v=ecc038567549</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/24/full.webp?v=b612aea439b1</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/25/full.webp?v=8abea4cb8fa3</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/26/full.webp?v=1c0f052d63a4</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/27/full.webp?v=6732cc51fc3c</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/28/full.webp?v=d56c599458ea</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/29/full.webp?v=e2ba6bdcebb3</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/30/full.webp?v=8a36cd0e2a5b</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G87T1066981/31/full.webp?v=942507acecfa</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGJU3G88T1065273</unique_id>
       <url>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-black-2026/</url>
       <mark_id>Gac</mark_id>
@@ -476,6 +424,52 @@
       </images>
     </car>
     <car>
+      <unique_id>LMGNC3S86T1002359</unique_id>
+      <url>https://auto-team.pro/cars/gac-s7-15hyb-at-340-hp-4wd-sx-premium-gray-2026/</url>
+      <mark_id>Gac</mark_id>
+      <folder_id>S7</folder_id>
+      <year>2026</year>
+      <vin>LMGNC3S86T1002359</vin>
+      <price>6249000</price>
+      <sale_price>5799000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>450000</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <run>5</run>
+      <description>Автомобиль Gac S7, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/0/full.webp?v=2123e347d9a5</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/1/full.webp?v=39596bcc4be6</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/2/full.webp?v=0fa789434f20</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/3/full.webp?v=582f89106987</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/4/full.webp?v=0dd83054144f</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/5/full.webp?v=3f8c4d96de53</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/6/full.webp?v=03398a0127bf</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/7/full.webp?v=528f523ff75b</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/8/full.webp?v=f6ade8e473c1</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/9/full.webp?v=4cdeaae23288</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/10/full.webp?v=c42edb70a29e</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/11/full.webp?v=1528ea0606ad</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/12/full.webp?v=e11ff1b5f531</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/13/full.webp?v=8d571423e754</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/14/full.webp?v=f6a4dd3d8ea1</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/15/full.webp?v=21e5f2729fc9</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/16/full.webp?v=e11b8af9b5ea</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/17/full.webp?v=7390cedef4c9</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/18/full.webp?v=a0dfac16688f</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/19/full.webp?v=ea8353c06486</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/20/full.webp?v=7cc32487c6d0</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/21/full.webp?v=e24588148b9e</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/22/full.webp?v=2c50a5abbba0</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/23/full.webp?v=0160104e9e14</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/24/full.webp?v=83d794fc0b73</image>
+        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S84T1002361/25/full.webp?v=e4e743b7321a</image>
+      </images>
+    </car>
+    <car>
       <unique_id>LMGNC3S88T1002251</unique_id>
       <url>https://auto-team.pro/cars/gac-s7-15hyb-at-340-hp-4wd-sx-premium-green-2026/</url>
       <mark_id>Gac</mark_id>
@@ -488,8 +482,9 @@
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>450000</max_benefit>
       <color>зеленый</color>
+      <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>5</run>
       <description>Автомобиль Gac S7, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., зеленый</description>
       <images>
         <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGNC3S88T1002251/0/full.webp?v=5e5ade03a130</image>
