@@ -125,43 +125,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGJU3G82T1065172</unique_id>
-      <url>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-black-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS8, II</folder_id>
-      <year>2026</year>
-      <vin>LMGJU3G82T1065172</vin>
-      <price>5349000</price>
-      <sale_price>4249000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>1100000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>3</run>
-      <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/0/full.webp?v=ec86d39b89b5</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/1/full.webp?v=f589031b54de</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/2/full.webp?v=d6ef43203d23</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/3/full.webp?v=3c9107d94653</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/4/full.webp?v=6ed0e0037169</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/5/full.webp?v=77a96f36daba</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/6/full.webp?v=89fb3a945f6f</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/7/full.webp?v=6041ec7ace54</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/8/full.webp?v=d8bb7dd63d25</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/9/full.webp?v=f17bf31239f5</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/10/full.webp?v=404837665d05</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/11/full.webp?v=fc20c9219e16</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/12/full.webp?v=f899c5aa47fb</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/13/full.webp?v=803f8a131bcf</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/14/full.webp?v=481d16ad9a6f</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/15/full.webp?v=aff6b677116c</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G82T1065172/16/full.webp?v=8b3669cd78a9</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGJU3G83T1065990</unique_id>
       <url>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-white-2026/</url>
       <mark_id>Gac</mark_id>
