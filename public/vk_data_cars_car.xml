@@ -172,54 +172,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGJU3G85T1066767</unique_id>
-      <url>https://auto-team.pro/cars/gac-gs8-ii-20-at-231-hp-4wd-gx-premium-gray-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS8, II</folder_id>
-      <year>2026</year>
-      <vin>LMGJU3G85T1066767</vin>
-      <price>5349000</price>
-      <sale_price>4249000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>1100000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>9</run>
-      <description>Автомобиль Gac GS8, II, GX Premium, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/0/full.webp?v=fb2459c7fce8</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/1/full.webp?v=da4f797f54a3</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/2/full.webp?v=64d775a770d8</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/3/full.webp?v=a2edc4110865</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/4/full.webp?v=322f91183c98</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/5/full.webp?v=fa219708d3bc</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/6/full.webp?v=30fe45d17ff9</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/7/full.webp?v=01ccd72cd016</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/8/full.webp?v=9b7d3194f80c</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/9/full.webp?v=4b68cb540482</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/10/full.webp?v=318a5dd3aa2d</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/11/full.webp?v=ddb283f68a25</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/12/full.webp?v=53d820e4dd5a</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/13/full.webp?v=a2edcf997036</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/14/full.webp?v=125386a8fdf6</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/15/full.webp?v=8003fd4d1da7</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/16/full.webp?v=610f8e473676</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/17/full.webp?v=ae646393da7f</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/18/full.webp?v=66713d09b297</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/19/full.webp?v=10df68ffe7b4</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/20/full.webp?v=beeb862fe312</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/21/full.webp?v=b9c9ab080cae</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/22/full.webp?v=2f95d4270c37</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/23/full.webp?v=d6ad52b09aad</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/24/full.webp?v=5498ba73fe4c</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/25/full.webp?v=8c284b8f5391</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/26/full.webp?v=0c5f5453bfc9</image>
-        <image>https://img.upspace.ru/cars/auto-team.pro/new/LMGJU3G85T1066767/27/full.webp?v=650e2017a114</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGNC3S84T1002361</unique_id>
       <url>https://auto-team.pro/cars/gac-s7-15hyb-at-340-hp-4wd-sx-premium-gray-2026/</url>
       <mark_id>Gac</mark_id>
