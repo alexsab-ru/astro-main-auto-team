@@ -26,6 +26,78 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LMGAE3G80T1005887</id>
+    <link>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gl-gray-2026/</link>
+    <brand>Gac</brand>
+    <model>GS4</model>
+    <year>2026</year>
+    <title>Gac GS4 GL 2026</title>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G80T1005887/0/full.webp?v=94e5a58b3733</image_link>
+    <price>4049000 RUB</price>
+    <sale_price>3199000 RUB</sale_price>
+    <min_price>3199000 RUB</min_price>
+    <max_price>4049000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>1</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LMGAE3G80T1005887</vin>
+    <availability>на заказ</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LMGAE3G83T1006466</id>
+    <link>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gl-black-2026/</link>
+    <brand>Gac</brand>
+    <model>GS4</model>
+    <year>2026</year>
+    <title>Gac GS4 GL 2026</title>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G83T1006466/0/full.webp?v=9ac67849fb35</image_link>
+    <price>4049000 RUB</price>
+    <sale_price>3199000 RUB</sale_price>
+    <min_price>3199000 RUB</min_price>
+    <max_price>4049000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>1</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LMGAE3G83T1006466</vin>
+    <availability>на заказ</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LMGAE3G86T1006221</id>
+    <link>https://auto-team.pro/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</link>
+    <brand>Gac</brand>
+    <model>GS4</model>
+    <year>2026</year>
+    <title>Gac GS4 GL 2026</title>
+    <image_link>https://img.upspace.ru/cars/auto-team.pro/new/LMGAE3G86T1006221/0/full.webp?v=18bdb5ce8a7a</image_link>
+    <price>4049000 RUB</price>
+    <sale_price>3199000 RUB</sale_price>
+    <min_price>3199000 RUB</min_price>
+    <max_price>4049000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>1</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LMGAE3G86T1006221</vin>
+    <availability>на заказ</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LMGBB1L82S3147751</id>
     <link>https://auto-team.pro/cars/gac-empow-15-amt-170-hp-gl-s-style-white-2025/</link>
     <brand>Gac</brand>
